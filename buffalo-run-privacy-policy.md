@@ -1,40 +1,39 @@
 # Buffalo Run — Privacy Policy
+Updated: December 16, 2026
+Developer/publisher: MD
+Contact: [whyzomd@gmail.com](mailto:whyzomd@gmail.com)
 
-Effective date: December 15, 2026
+## Your game data
+Buffalo Run stores your best distance, preferences including your selected coat and equipment, reminder choices, coin wallet, boost inventory, purchase-token hashes and delivery confirmation records, completed-run count and failed-run count on your device. The game has no in-game account, chat or developer-operated cloud score service. This internal-testing build queries Google Play for localized prices and purchase restoration. Google Play checkout is available when Play provides an eligible product and localized price. Purchased items are delivered on this device. Unowned premium coats and equipment remain available to preview. It does not request your contacts, camera, microphone or precise location.
 
-Buffalo Run is developed by Mahananda Reddy ("we", "us"). This policy explains what information the game handles and how it is used.
+Android or your device's backup service may back up local app data according to your system settings. Clearing app data or uninstalling may remove local records; restoration depends on your device and backup settings. Restore Purchases checks the same Google Play account for eligible unfinished coin purchases and legacy direct-payment cosmetic purchases. Coins already delivered and marked consumed with Google Play, including any unspent balance, cannot be recovered through Play purchase queries. Buffalo colors, skins and equipment bought with game coins, boost inventory and progress are saved locally and are not restored by Google Play. Changing phones does not transfer these records through the game. There is no developer backend, Firebase account or cloud wallet.
 
-## Information the game handles
+## Google Play purchases
+Only two consumable coin packs are sold for real money: 50,000 coins (coins_50000) and 120,000 coins (coins_120000). Prices and currency come from Google Play. Buffalo colors, elemental skins, equipment, magnets, shields and extra lives are bought individually with game coins. The game offers no subscriptions or direct-money item bundles.
 
-- **Game progress on your device.** Buffalo Run stores your game progress, settings, earned coins, and owned items locally on your device. The game has no account-based cloud wallet or automatic cross-device synchronization. Device backup or transfer features may help, depending on your system settings, but recovery is not guaranteed. Google Play order history is not a backup of your wallet, inventory or progress.
-- **Purchases.** Only coin packs are currently sold for real money through Google Play. Buffalo colors, elemental skins, equipment, magnets, shields, extra lives and coin-funded continues are bought individually with game coins. Herd Pass and direct-payment boost/cosmetic purchases are no longer offered in the app. We do not receive or store your card or bank details. Google Play provides us with purchase confirmation information (such as the product purchased and order status) so the game can deliver what you bought. Coin delivery and receipt-deduplication records are saved locally before the purchase is consumed with Google Play. Restore Purchases retries eligible unfinished deliveries and legacy direct-payment cosmetic ownership; it does not regrant delivered coin packs or recover an unspent local balance or items purchased with coins.
-- **Advertising.** Buffalo Run shows ads provided by Google AdMob. AdMob and its partners may collect device identifiers and usage information to serve and measure ads, subject to your consent choices. Where required (for example in the EEA/UK and certain US states), the game asks for your consent through Google's consent tools before personalized ads are served. You can change your choices in the game's privacy settings where available.
+Google processes billing through the Play account. The game receives product identifiers, purchase tokens, purchase state and signed purchase data from Google Play. Raw tokens and signatures are held in memory while processing; only hashes and delivery state are stored in the local billing record. Purchase state and ownership are queried directly through the Google Play Billing Library. Only purchased, non-suspended items grant benefits. No developer verification endpoint or Firebase service is used.
 
-- **Optional local reminders.** After the separate agreement acknowledgement, supported devices offer an optional reminder choice. Android notification permission is separate. If enabled, the game schedules daytime reminders while you are away, at least 24 hours apart. Android may delay or interrupt delivery. Opening the game cancels the pending reminder, and backgrounding schedules the next one. You can disable reminders in Settings; declining does not block play. Reminders are scheduled locally, without a developer push-notification server.
+## Advertising and privacy choices
+The Android game integrates Google's advertising and consent services. Those services may process an IP address (which can indicate approximate location), device/account advertising identifiers where allowed, ad interactions and diagnostic information for advertising, measurement and fraud prevention. This processing is handled by Google under its policies.
 
-The current internal-testing build uses test advertising; production ad serving is disabled.
+Consent information is checked when the app opens. Required consent forms appear at safe menu breaks before eligible ad requests. Where required by Google's consent service, **Ad privacy choices** in Settings lets you revisit your choices. Ad availability depends on your choices, region, connection and inventory. Production advertising remains disabled in this internal-testing build; configured production identifiers are not used for serving.
 
-## What we do not do
+Every failed attempt offers an available rewarded ad or a 1,500-game-coin continue from a safe recovery point. The ad must earn a confirmed reward; closing early grants nothing. Each coin continue saves its debit before recovery. Both options return after another failure. Owned extra lives can also continue while stock remains. Retry is always free. Magnets can be reactivated after their effect ends and shields after absorption, while owned charges remain.
 
-- We do not sell your personal information.
-- We do not require an account to play.
-- We do not collect your name, email address, or contacts through the game. If you email us for support, we use your message only to respond to you.
+A ready regular interstitial is displayed after every fourth failure when privacy and presentation requirements permit. Every failure is saved immediately, including failures after continuing. Successful runs do not advance this counter. If no ad is ready, or display fails, the game skips it without waiting or queuing it for later. Ads do not interrupt active running, and opening or resuming the app does not start an ad.
 
-## Children
+[Google Privacy Policy](https://policies.google.com/privacy)
+[How Google uses information from partner apps](https://policies.google.com/technologies/partner-sites)
 
-Buffalo Run is intended for teens and adults (ages 13 and above). It is not directed at children under 13.
+## Optional reminders
+Reminders start off. They are scheduled locally only after you turn them on and allow notifications in Android. After the first-launch agreement, a separate optional prompt offers reminders. While you are away, the game schedules recurring daytime reminders at least 24 hours apart, using one replaceable local notification, not a remote push account or mailing list. Opening the game cancels the current reminder; leaving schedules the next one. Turning reminders off cancels the reminder. Android may delay or clear scheduled delivery.
 
-## Your choices
+## Audience
+Buffalo Run is intended for ages 13 and above and is not directed at children under 13.
 
-- If you have a legacy Herd Pass subscription, manage or cancel it through Google Play (Play Store → Payments and subscriptions → Subscriptions). The current game no longer grants Herd Pass benefits.
-- You can reset your ad consent choices in the game's privacy settings where available, and control ad personalization in your device settings.
-- Clearing app data, uninstalling or changing phones can lose your coins, inventory and progress. Signing into the same Google Play account alone does not restore local game data, including coins already delivered but not spent.
-- For missing purchases, contact us with the Google Play order ID, purchase date and a description. Do not send passwords or payment-card information.
+## Your controls
+Use Settings for sound, volume, reminders and available advertising privacy choices. Android also provides notification, advertising-ID and app-data controls. To ask about information handled by MD, email the contact above. If you email support, your mail provider and MD receive what you choose to send; please omit passwords and unnecessary sensitive information.
 
 ## Changes
+Updates to these practices will be reflected in a dated notice in the app.
 
-If this policy changes, the updated version will be published at this address with a new effective date.
-
-## Contact
-
-Questions about this policy: whyzomd@gmail.com
